@@ -90,7 +90,7 @@ for post in posts:
   )
 write_html("index.html", "THINKING OUT LOUD", div(
   div({"class": "header"}, "ABOUT ME"),
-  div({"class": "text-block"}, "I am Fatih Erikli. I am a software developer who lives in Turkey."),
+  div({"class": "text-block"}, "I am Fatih Erikli. I am a freelance full-stack software developer."),
   div({"class": "header"}, "BLOG"),
   *posts_tags,
   div({"class": "header"}, "DEMOS"),
@@ -107,8 +107,12 @@ write_html("index.html", "THINKING OUT LOUD", div(
     div("Bezier surface editing app with grouping, split, slice features.")
   ),
   div({"class": "demo"},
-    a({"class": "demo-title", "href": "hhttps://fatih-erikli-potato.github.io/path-draw/", "target": "_blank"}, "https://fatih-erikli-potato.github.io/path-draw/"),
+    a({"class": "demo-title", "href": "https://fatih-erikli-potato.github.io/path-draw/", "target": "_blank"}, "https://fatih-erikli-potato.github.io/path-draw/"),
     div("Bezier path drawing tool with infinite zoom.")
+  ),
+  div({"class": "demo"},
+    a({"class": "demo-title", "href": "https://fatih-erikli.github.io/solitaire/", "target": "_blank"}, "https://fatih-erikli.github.io/solitaire/"),
+    div("Solitaire game implemented in Javascript.")
   )
 ))
 
