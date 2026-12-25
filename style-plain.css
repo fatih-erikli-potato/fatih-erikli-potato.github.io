@@ -1,5 +1,5 @@
 body {
-  font-family: system-ui, sans-serif;
+  font-family: Roboto, system-ui, sans-serif;
   line-height: 1.4;
 }
 .header {
@@ -23,7 +23,7 @@ a {color: black; text-decoration: none;}
 a:hover {text-decoration: underline;}
 pre {padding: 10px 10px;
     background: #eeeeee;
-    border-radius: 10px;}
+    border-radius: 10px; font-family: "Roboto mono", monospace; font-size: 14px;}
 .footer {
   border-top: 1px solid black;
   margin: 10px 0;

@@ -82,6 +82,9 @@ def make_html_w_doctype(attrs, *tag_definitions):
   if "scripts" in attrs:
     for script_url in attrs["scripts"]:
       html += make_html(script({"src": script_url}))
+  if "head_tags" in attrs:
+    for tag in attrs["head_tags"]:
+      html += make_html(tag)
   html += "<title>"
   html += strip_lt_gt(attrs.get("title"))
   html += "</title>"
@@ -97,7 +100,8 @@ allowed_tags = ["form", "div", "label", "input", "a", "img", "svg", "polygon", "
                 "item", "title", "link", "description"]
 self_closing_tags = ["br", "link", "img"]
 allowed_attrs = ["src", "style", "class", "alt", "href", "action", "disabled", "rel",
-                 "method", "type", "value", "width", "height", "points", "stroke", "fill", "xmlns", "enctype", "name", "target"]
+                 "method", "type", "value", "width", "height", "points", "stroke", "fill", "xmlns", "enctype", "name", "target",
+                 "crossorigin"]
 
 def make_html(array):
   tag_name = array[0]

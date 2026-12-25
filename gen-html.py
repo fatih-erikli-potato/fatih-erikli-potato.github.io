@@ -1,4 +1,4 @@
-from html import make_html_w_doctype, div, img, a, pre, span, p
+from html import make_html_w_doctype, div, img, a, pre, span, p, link
 from syntax_highlighter import tokenize
 from syntax_highlighter_js import tokenize as tokenize_js
 from get_posts import get_posts
@@ -63,10 +63,17 @@ def get_text_paragraphs(text, scale):
         ps.append(p(paragraph))
   return ps
 
+#<link rel="preconnect" href="https://fonts.googleapis.com">
+#<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
 def write_html(filename, title, *content):
   html = make_html_w_doctype(
     {"title": title, "favicon_url": "/favicon.png",
-    "styles": ["/style-plain.css"],
+    "styles": ["/style-plain.css", "https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"],
+    "head_tags": [
+      link({"rel": "preconnect", "href": "https://fonts.googleapis.com"}),
+      link({"rel": "preconnect", "href": "https://fonts.gstatic.com", "crossorigin": True}),
+    ],
     "scripts": []},
     div({"class": "container"}, *content,
       div({"class": "footer"},
