@@ -68,6 +68,17 @@ def make_rss(*tag_definitions):
   rss += '</rss>'
   return rss
 
+def make_sitemap(urls):
+  rss = '<?xml version="1.0" encoding="UTF-8"?>'
+  rss += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+  for url in urls:
+    rss += '<url>'
+    rss += '<loc>%(url)s</loc>' % url
+    rss += '<lastmod>%(date)s</lastmod>' % url
+    rss += '/<url>'
+  rss += '</urlset>'
+  return rss
+
 def make_html_w_doctype(attrs, *tag_definitions):
   html = "<!doctype html>"
   html += "<html>"

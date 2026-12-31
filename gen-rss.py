@@ -1,4 +1,4 @@
-from html import make_rss, title, link, description, item
+from html import make_rss, make_sitemap, title, link, description, item
 from get_posts import get_posts
 
 posts = get_posts(preview=True)
@@ -22,3 +22,9 @@ rss_text = make_rss(
 
 with open("rss.xml", "w") as f:
   f.write(rss_text)
+
+with open("sitemap.xml", "w") as f:
+  f.write(make_sitemap([{
+  "url": "https://fatih-erikli-potato.github.io/blog/%s.html" % post["slug"],
+  "date": post["date"]
+  } for post in posts]))
