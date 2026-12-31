@@ -1,4 +1,4 @@
-from html import make_html_w_doctype, div, img, a, pre, span, p, link
+from html import make_html_w_doctype, div, img, a, pre, span, p, link, meta
 from syntax_highlighter import tokenize
 from syntax_highlighter_js import tokenize as tokenize_js
 from get_posts import get_posts
@@ -71,6 +71,7 @@ def write_html(filename, title, *content):
     {"title": title, "favicon_url": "/favicon.png",
     "styles": ["/style-plain.css", "https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"],
     "head_tags": [
+      meta({"name": "description", "content": "Personal web page of Fatih Erikli"}),
       link({"rel": "preconnect", "href": "https://fonts.googleapis.com"}),
       link({"rel": "preconnect", "href": "https://fonts.gstatic.com", "crossorigin": True}),
     ],

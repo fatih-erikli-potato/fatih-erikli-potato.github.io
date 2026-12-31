@@ -108,11 +108,11 @@ def make_html_w_doctype(attrs, *tag_definitions):
   return html
 
 allowed_tags = ["form", "div", "label", "input", "a", "img", "svg", "polygon", "br", "script", "span", "link", "p", "pre",
-                "item", "title", "link", "description"]
+                "item", "title", "link", "description", "meta"]
 self_closing_tags = ["br", "link", "img"]
 allowed_attrs = ["src", "style", "class", "alt", "href", "action", "disabled", "rel",
                  "method", "type", "value", "width", "height", "points", "stroke", "fill", "xmlns", "enctype", "name", "target",
-                 "crossorigin"]
+                 "crossorigin", "content"]
 
 def make_html(array):
   tag_name = array[0]
@@ -150,6 +150,7 @@ def make_html(array):
 
 def span(*args): return ["span", *args]
 def link(*args): return ["link", *args]
+def meta(*args): return ["meta", *args]
 def script(*args): return ["script", *args]
 def br(*args): return ["br", *args]
 def form(*args): return ['form', *args]
