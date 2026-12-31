@@ -100,7 +100,7 @@ for post in posts:
     )
   )
 write_html("index.html", "THINKING OUT LOUD", div(
-  img({"src": "me.jpg", "alt": "Fatih Erikli", "width": "120px", "height": "120px"}),
+  img({"src": "me.jpg", "alt": "Fatih Erikli", "width": "120px", "height": "120px", "style": {"border-radius": "10px"}}),
   div({"class": "header"}, "ABOUT ME"),
   div({"class": "text-block"}, "I am Fatih Erikli. I am a freelance full-stack software developer."),
   div({"class": "header"}, "BLOG"),
