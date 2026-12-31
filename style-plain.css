@@ -36,3 +36,12 @@ pre {padding: 10px 10px;
   margin: 0 0 5px;
   padding-bottom: 5px;
 }
+.blog-post-title {
+  display: flex;
+}
+.blog-post-title .date {
+  width: 6em;
+}
+.date {
+  color: gray;
+}
