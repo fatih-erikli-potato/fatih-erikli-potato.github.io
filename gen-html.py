@@ -91,8 +91,10 @@ posts = []
 posts = get_posts()
 posts_tags = []
 for post in posts:
+  print(post["date"])
   posts_tags.append(
-    div({"class": "text-block"},
+    div({"class": "text-block blog-post-title"},
+      div({"class": "date"}, post["date"]),
       a({"href": "blog/{0}.html".format(post["slug"])}, post["title"])
     )
   )
@@ -129,5 +131,6 @@ for post in posts:
   write_html("blog/{0}.html".format(post["slug"]), post["title"],
     div({"class": "text-block"}, a({"href": "/"}, "home")),
     div({"class": "header"}, post["title"]),
+    div({"class": "date"}, post["date"]),
     *get_text_paragraphs(post["content"], 0.05)
   )

@@ -1,5 +1,6 @@
 Regex-free routing in Python
 regex-free-routing-in-python
+Dec 2026
 Routing may be challenging. I created a simple router, I use it when I create web apps with Python.
 - code:python -
 rules = []
@@ -98,6 +99,7 @@ Good luck playing with this.
 ----
 Slicing bezier surfaces
 slicing-bezier-surfaces
+Oct 2026
 It is possible to split a bezier surface into two pieces. It helps to slice a surface into several pieces by keeping the whole shape in its original form. In that way we are able to shape one piece of several slices of a whole surface.
 
 - code:js -
@@ -177,6 +179,7 @@ Good luck playing with that.
 ----
 Rendering a bezier surface
 rendering-a-bezier-surface
+Jan 2026
 Previously I wrote a blog post about how to interpolate a bezier curve. A bezier curve helps us to create smooth lines, surfaces, type faces. A bezier surface is set of bezier curves that is used for imaging a part of something. Before rendering a bezier surface, I will mention about how to render something with Python programming language. I will demonstrate it by rendering a set of cubes. I will simply create cubes, then get the average color of cubes stays on area of each face of bezier surface.
 
 This is only an experiment. For professional purpose, different shading models with materials such as Phong shading may be better. I like experimenting this. It's fun to see how the shading is done without lighting-shading math done.
@@ -279,6 +282,7 @@ Good luck playing with that.
 ----
 Syntax highlighting in Python
 syntax-highlighting-in-python
+Oct 2025
 I created a syntax highlighter to make my codes looking colorful in my blog. It is written in Python, so it does not require a Javascript code when the page is loaded. It is useful when you create html pages for documentation or a blog. Instead of making it packaged, I share the code piece, so it will be easer to modify when you find something missing.
  
 - code:python -
@@ -299,10 +303,12 @@ Good luck playing with that.
 ----
 Comma separated values
 comma-separated-values
+Jan 2025
 I think it isn't a format. It is what it is. Domains are dot separated, URLs are slash seperated values so the something like a, b, c is comma separated values. Value is a thing that people are not being certain about. They are amperstand separated values that contains equals separated values something like that.
 ----
 Interpolating a bezier curve
 interpolating-a-bezier-curve
+Jan 2025
 It is difficult to implement an interpolation of a bezier curve without seeing how it actually works. It requires too much attention to understand what is really happenning there. It is also difficult to find a clean implementation if you google that. You will most likely find an obfuscated version of a written clean code. So I am sharing a whole food with you.
  
 
