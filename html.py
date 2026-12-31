@@ -75,7 +75,7 @@ def make_sitemap(urls):
     rss += '<url>'
     rss += '<loc>%(url)s</loc>' % url
     rss += '<lastmod>%(date)s</lastmod>' % url
-    rss += '/<url>'
+    rss += '</url>'
   rss += '</urlset>'
   return rss
 
