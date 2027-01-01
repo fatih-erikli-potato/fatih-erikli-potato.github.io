@@ -99,8 +99,8 @@ for post in posts:
       a({"href": "blog/{0}.html".format(post["slug"])}, post["title"])
     )
   )
-write_html("index.html", "THINKING OUT LOUD", div(
-  img({"src": "me.jpg", "alt": "Fatih Erikli", "width": "120px", "height": "120px", "style": {"border-radius": "10px"}}),
+write_html("index.html", "Fatih Erikli's Personal Web Page", div(
+  img({"src": "me.jpg", "class": "me", "alt": "Fatih Erikli", "width": "120px", "height": "120px", "style": {"border-radius": "10px"}}),
   div({"class": "header"}, "ABOUT ME"),
   div({"class": "text-block"}, "I am Fatih Erikli. I am a freelance full-stack software developer."),
   div({"class": "header"}, "BLOG"),
